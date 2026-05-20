@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>اتصل بنا</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONS -->
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+
+      Webi Net
+
+    </div>
+
+    <nav>
+
+      <a href="index.html">الرئيسية</a>
+
+      <a href="about.html">نبذة عنا</a>
+
+      <a href="products.html">المنتجات</a>
+
+      <a href="contact.html">اتصل بنا</a>
+
+    </nav>
+
+  </header>
+
+  <!-- CONTACT -->
+
+  <section class="contact-page">
+
+    <div class="contact-container">
+
+      <!-- FORM -->
+
+      <form id="contactForm">
+
+        <h2>
+
+          تواصل معنا
+
+        </h2>
+
+        <input
+        type="text"
+        id="name"
+        placeholder="الاسم الكامل"
+        required>
+
+        <input
+        type="email"
+        id="email"
+        placeholder="البريد الإلكتروني"
+        required>
+
+        <textarea
+        id="message"
+        rows="7"
+        placeholder="اكتب رسالتك"
+        required></textarea>
+
+        <button type="submit">
+
+          إرسال الرسالة
+
+        </button>
+
+        
+
+      </form>
+
+      <!-- PAYMENT METHODS -->
+
+<div class="payment-methods">
+
+  <h2>
+
+    اختر طريقة الدفع
+
+  </h2>
+
+  <div class="payment-options">
+
+    <label class="payment-card">
+
+      <input
+      type="radio"
+      name="payment"
+      required>
+
+      <span>💳 Visa</span>
+
+    </label>
+
+    <label class="payment-card">
+
+      <input
+      type="radio"
+      name="payment">
+
+      <span>🏦 Master Card</span>
+
+    </label>
+
+    <label class="payment-card">
+
+      <input
+      type="radio"
+      name="payment">
+
+      <span>💰 PayPal</span>
+
+    </label>
+
+    <label class="payment-card">
+
+      <input
+      type="radio"
+      name="payment">
+
+      <span>🚚 الدفع عند الاستلام</span>
+
+    </label>
+
+  </div>
+
+</div>
+
+      <div class="contact-info">
+
+        <h2>
+
+          معلومات التواصل
+
+        </h2>
+
+        <p>
+
+          📍 عمان - الأردن
+
+        </p>
+
+        <p>
+
+          📞 0790000000
+
+        </p>
+
+        <p>
+
+          ✉ webinet@gmail.com
+
+        </p>
+
+        <!-- SOCIAL -->
+
+        <div class="social-icons">
+
+          <a href="https://facebook.com"
+          target="_blank">
+
+            <i class="fa-brands fa-facebook-f"></i>
+
+          </a>
+
+          <a href="https://instagram.com"
+          target="_blank">
+
+            <i class="fa-brands fa-instagram"></i>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SCRIPT -->
+
+  <script>
+
+    const form =
+    document.getElementById("contactForm");
+
+    const successMessage =
+    document.getElementById("success-message");
+
+    form.addEventListener("submit",
+
+    function(event){
+
+      event.preventDefault();
+
+      successMessage.style.display = "block";
+
+      form.reset();
+
+    });
+
+  </script>
+
+</body>
+
+</html>
